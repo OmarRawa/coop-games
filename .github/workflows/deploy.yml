@@ -3,6 +3,7 @@
 #   Monster Ranch      -> https://<user>.github.io/<repo>/monster-ranch/
 #   Scrap Brawl        -> https://<user>.github.io/<repo>/scrap-brawl/
 #   Junktown Nights    -> https://<user>.github.io/<repo>/junktown/
+#   Player DNA         -> https://<user>.github.io/<repo>/player-dna/ (already built, copied as it is)
 name: Deploy to GitHub Pages
 
 on:
@@ -49,6 +50,8 @@ jobs:
           cp -r scrap-brawl/dist/. site/scrap-brawl/
           mkdir -p site/junktown
           cp -r junktown/dist/. site/junktown/
+          mkdir -p site/player-dna
+          cp -r player-dna/. site/player-dna/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
