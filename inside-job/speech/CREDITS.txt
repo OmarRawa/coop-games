@@ -1,0 +1,7 @@
+Speech-to-text used on the "Watch and check" page. It runs on the viewer's own computer.
+
+Model: parakeet-tdt_ctc-110m by NVIDIA (NeMo) and Suno, licensed CC BY 4.0.
+https://huggingface.co/nvidia/parakeet-tdt_ctc-110m  https://creativecommons.org/licenses/by/4.0/
+Changes: the CTC half only, made smaller (int8, ONNX) by the sherpa-onnx project, and cut into pieces for download.
+
+Runtime: ONNX Runtime Web by Microsoft, MIT License. https://github.com/microsoft/onnxruntime
