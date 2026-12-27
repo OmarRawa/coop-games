@@ -5,6 +5,7 @@
 #   Junktown Nights    -> https://<user>.github.io/<repo>/junktown/
 #   Player DNA         -> https://<user>.github.io/<repo>/player-dna/ (already built, copied as it is)
 #   Inside Job         -> https://<user>.github.io/<repo>/inside-job/ (already built, copied as it is)
+#   Trapdoor           -> https://<user>.github.io/<repo>/trapdoor/ (already built, copied as it is)
 name: Deploy to GitHub Pages
 
 on:
@@ -55,6 +56,8 @@ jobs:
           cp -r player-dna/. site/player-dna/
           mkdir -p site/inside-job
           cp -r inside-job/. site/inside-job/
+          mkdir -p site/trapdoor
+          cp -r trapdoor/. site/trapdoor/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
