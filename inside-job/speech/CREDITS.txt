@@ -1,6 +1,10 @@
-Speech-to-text used on the "Watch and check" page. It runs on the viewer's own computer.
+Speech-to-text used to write out what players said. It runs on the computer that writes out the words, and the sound stays there.
 
-Model: parakeet-tdt_ctc-110m by NVIDIA (NeMo) and Suno, licensed CC BY 4.0.
+Main model: parakeet-tdt-0.6b-v2 by NVIDIA, licensed CC BY 4.0.
+https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2  https://creativecommons.org/licenses/by/4.0/
+Changes: made smaller (int8, ONNX) by the sherpa-onnx project, and cut into pieces for download.
+
+Backup model: parakeet-tdt_ctc-110m by NVIDIA (NeMo) and Suno, licensed CC BY 4.0.
 https://huggingface.co/nvidia/parakeet-tdt_ctc-110m  https://creativecommons.org/licenses/by/4.0/
 Changes: the CTC half only, made smaller (int8, ONNX) by the sherpa-onnx project, and cut into pieces for download.
 
